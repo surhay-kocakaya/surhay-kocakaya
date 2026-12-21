@@ -6,14 +6,14 @@ I work on operational problems and use data science as a tool to solve them. A t
 
 ## Selected EPFL & Company projects
 
-### [Robust journey planner](https://github.com/surhay-kocakaya/SBB-EPFL-project-COM-490)
+### [Robust journey planner](https://github.com/surhay-kocakaya/SBB-EPFL-project-COM-490) (SBB)
 *Which connection should you take if you have to be on time?*
 
 The planner returns the latest departure that still arrives on time with the confidence you ask for. On nine days the model had not seen, journeys planned at 90% confidence arrived on time in 95.3% of cases, against 41.4% for the fastest route. The price is leaving 12 minutes earlier.
 
 COM-490 Large-scale data science for real-world data, team of five. Connection Scan Algorithm, random forest, conformal calibration, Spark.
 
-### [Hydropower efficiency diagnosis](https://github.com/surhay-kocakaya/Axpo-EPFL-project-CIVIL-426)
+### [Hydropower efficiency diagnosis](https://github.com/surhay-kocakaya/Axpo-EPFL-project-CIVIL-426) (AXPO)
 *Did the turbine lose efficiency, or did a sensor drift?*
 
 We estimated the daily efficiency of turbines the model had never seen, then tested whether each change came from the machine or from its measurements. First place in the Axpo data challenge. Code only, because the data are confidential.
