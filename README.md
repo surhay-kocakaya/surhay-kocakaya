@@ -1,8 +1,8 @@
 # Surhay Kocakaya
 
-MSc student in Management Science and Engineering at EPFL, with a minor in Systems Engineering. Before EPFL I spent two years in supply chain and production engineering at Mercedes-Benz Türk.
+I am an MSc student in Management Science and Engineering at EPFL, with a minor in Systems Engineering. Before EPFL I spent two years at Mercedes-Benz Türk, where I started as a supply chain analyst intern and was promoted to senior production engineer.
 
-I work on operational problems and use data science as a tool to solve them. A technically correct model is not automatically the right fix for the business, so each project below starts from a question someone needs answered.
+I use data science as a tool rather than the goal. A technically correct model can still be the wrong fix for the business, so I first work out which decision has to be made and what causes the problem. The projects below follow that order.
 
 ## Selected EPFL & Company projects
 
