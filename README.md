@@ -4,7 +4,7 @@ MSc student in Management, Technology and Entrepreneurship at EPFL, with a minor
 
 I work on operational problems and use data science as a tool to solve them. A technically correct model is not automatically the right fix for the business, so each project below starts from a question someone needs answered.
 
-## Selected EPFL projects
+## Selected EPFL & Company projects
 
 ### [Robust journey planner](https://github.com/surhay-kocakaya/SBB-EPFL-project-COM-490)
 *Which connection should you take if you have to be on time?*
