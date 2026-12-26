@@ -4,8 +4,6 @@ I am an MSc student in Management Science and Engineering at EPFL, with a minor 
 
 I use data science as a tool rather than the goal. A technically correct model can still be the wrong fix for the business, so I first work out which decision has to be made and what causes the problem. The projects below follow that order.
 
-## Selected EPFL & Company projects
-
 ### [Robust journey planner](https://github.com/surhay-kocakaya/SBB-EPFL-project-COM-490) (SBB)
 *Which connection should you take if you have to be on time?*
 
